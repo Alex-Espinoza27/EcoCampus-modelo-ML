@@ -1,0 +1,17 @@
+[
+  "agua_litros",
+  "ciudad",
+  "co2_kg",
+  "energia_auditorios_kwh",
+  "energia_comedor_kwh",
+  "energia_laboratorios_kwh",
+  "energia_salones_kwh",
+  "energia_total_kwh",
+  "nombre_completo",
+  "ocupacion_pct",
+  "potencia_total_kw",
+  "reading_id",
+  "sede_x",
+  "sede_y",
+  "temperatura_exterior_c"
+]
