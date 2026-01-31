@@ -6,12 +6,22 @@ API REST para consumir el modelo de Machine Learning que predice el consumo ener
 
 ## 📋 Tabla de Contenidos
 
+- [Recursos del Proyecto](#-recursos-del-proyecto)
 - [Instalación](#-instalación)
 - [Ejecución](#️-ejecución)
 - [Endpoints](#-endpoints)
 - [Integración con Frontend](#-integración-con-frontend)
 - [Documentación Técnica del Modelo](#-documentación-técnica-del-modelo-de-machine-learning)
 - [FAQ](#-faq)
+
+---
+
+## 📂 Recursos del Proyecto
+
+En la raíz del repositorio se encuentran los archivos fuente del análisis:
+
+- **Notebook:** [`Hakathon.ipynb`](./Hakathon.ipynb) (Modelado y experimentos).
+- **Dataset:** [`df_general_1.csv`](./df_general_1.csv) (Datos históricos).
 
 ---
 
